@@ -1,27 +1,30 @@
-### Link de la presentación : https://www.canva.com/design/DAF24G213eY/vcTobgTSJvWYsVq-qE5mrQ/edit
+### Link de la presentación: [Presentación en Canva](https://www.canva.com/design/DAF24G213eY/vcTobgTSJvWYsVq-qE5mrQ/edit)
 
 ### Documentación de Diapositivas:
-- 1: Presentación equipo, somos CS IEEE uniandes
-- 2: Explicar que ese problema puede verse sencillo, pero siempre y cuando haya pocas barras: Resolver este problema se hace a través que un algoritmo (explicar qué es).
-    - Cómo expresar los pasos matemáticamente ?
-    - Qué pasa y tengo 500 barras?
-    - El cerebro humano es muy rápido encontrando patrones sencillos
-    - Cómo crear ese proceso → algoritmo (expresión matemática : mayor que, menor qué )
-- 3: A ojo no sabemos, necesitamos una regla:
-    - imagina 600 puntos
-    - algoritmo de mapas en navegación de GPS (Dijkstra)
-    - Poner en lista
-    - algoritmos llamados matemática discreta
-    - Uber, GoogleMaps, Didi Waze, etc…
-- 4: Explicar la historia de Cobol pero que ahora es más fácil programar (recursos y lenguajes de alto nivel)
-- 5:  ¿Qué es un lenguaje de alto nivel?
-- 6: Qué tan difícil es programar
-- 7: qué es Python?
-- 8: historia de Python ( origen del nombre, su pico de popularidad y fecha de nacimiento)
-- 9:
-- 10:
-- 11: Explicar en qué es usa python
 
-### Material de soporte:
-- https://youtu.be/RtevrQZCdAU?si=wKaAsK5Q-UobOIy-
-## Primeros pasos en la Inteligencia Artificial
+1. **Presentación del Equipo: Somos CS IEEE Uniandes**
+2. **El Desafío del Problema:**
+    - Se ve sencillo, pero ¿qué sucede con muchas barras?
+    - La solución radica en un algoritmo.
+    - Expresión matemática de los pasos.
+    - ¿Cómo enfrentarse a 500 barras?
+    - La capacidad del cerebro humano para detectar patrones simples.
+    - Creación del proceso: Algoritmo y su expresión matemática.
+3. **La Necesidad de una Regla:**
+    - Imaginemos 600 puntos.
+    - Algoritmo de mapas en la navegación GPS (Dijkstra).
+    - Proceso de listado.
+    - Algoritmos de matemática discreta.
+    - Aplicaciones: Uber, Google Maps, Didi Waze, etc.
+4. **La Evolución de la Programación:**
+    - Historia de Cobol y la simplificación actual.
+5. **Lenguajes de Alto Nivel: ¿Qué son?**
+6. **La Percepción sobre la Programación: ¿Qué tan difícil es?**
+7. **Introducción a Python: ¿Qué es?**
+8. **Historia de Python: Origen del Nombre, Popularidad y Fecha de Nacimiento**
+9. *(Espacio para Contenido Adicional)*
+10. *(Espacio para Contenido Adicional)*
+11. **Aplicaciones de Python en la Actualidad: ¿Dónde se Usa?**
+
+### Material de Soporte:
+- [Video Introductorio sobre Inteligencia Artificial](https://youtu.be/RtevrQZCdAU?si=wKaAsK5Q-UobOIy-)
