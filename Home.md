@@ -1,21 +1,15 @@
-Welcome to the Scouting wiki!
+# Bienvenido a la wiki de Scouting!
 
-# Talleres
+## Talleres
 
-## Introducción a la programación
-[ Material de apoyo ](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-Introducci%C3%B3n-a-la-programaci%C3%B3n)
+### Introducción a la Programación
+[Material de apoyo](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-Introducci%C3%B3n-a-la-programaci%C3%B3n)
 
+### Primeros Pasos en la Inteligencia Artificial
+[Material de apoyo](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Primeros-pasos-en-la-Inteligencia-Artificial)
 
-## Primeros pasos en la Inteligencia Artificial
-[ Material de apoyo ](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Primeros-pasos-en-la-Inteligencia-Artificial)
+### Taller de Ciberseguridad
+[Material de apoyo](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-de-Ciberseguridad)
 
-## Taller Ciberseguridad
-[ Material de apoyo ](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-de-Ciberseguridad)
-
-
-## Taller Binario
-[ Material de apoyo ](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-binario)
-
-
-
-
+### Taller Binario
+[Material de apoyo](https://github.com/Computer-Society-Uniandes/Scouting/wiki/Taller-binario)
