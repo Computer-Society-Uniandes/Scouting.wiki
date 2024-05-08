@@ -12,3 +12,6 @@
 - Mostrar página camaras sin seguridad 
 - Mostrar Web ataques en tiempo real
 - habalr pelisplus
+- Tipo de cifrados
+- Triada ciber seguridad
+- Explicar llave pública y privada
