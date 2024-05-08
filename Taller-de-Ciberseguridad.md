@@ -1,6 +1,7 @@
 ### Link de la presentación :
 ### Documentación de Diapositivas:
 ### Material de soporte:
+https://www.canva.com/design/DAGEpSbUSQo/YwojsT3pE77YQL5lcxieCA/edit?utm_content=DAGEpSbUSQo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 
 ### Ideas sueltas:
