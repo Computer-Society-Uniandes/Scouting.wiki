@@ -22,9 +22,10 @@
 6. **La Percepción sobre la Programación: ¿Qué tan difícil es?**
 7. **Introducción a Python: ¿Qué es?**
 8. **Historia de Python: Origen del Nombre, Popularidad y Fecha de Nacimiento**
-9. *(Espacio para Contenido Adicional)*
-10. *(Espacio para Contenido Adicional)*
-11. **Aplicaciones de Python en la Actualidad: ¿Dónde se Usa?**
+9. **¿Cómo funciona?: Variables**
+10. **¿Cómo funciona?: Funciones**
+11. **¿Cómo funciona?: Librerías**
+12. **Aplicaciones de Python en la Actualidad: ¿Dónde se Usa?**
 
 ### Material de Soporte:
 - [Video Introductorio sobre Inteligencia Artificial](https://youtu.be/RtevrQZCdAU?si=wKaAsK5Q-UobOIy-)
