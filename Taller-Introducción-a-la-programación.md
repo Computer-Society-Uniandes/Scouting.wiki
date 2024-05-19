@@ -24,8 +24,11 @@
 8. **Historia de Python: Origen del Nombre, Popularidad y Fecha de Nacimiento**
 9. **¿Cómo funciona?: Variables**
 10. **¿Cómo funciona?: Funciones**
+    - Bloques de código que realizan una tarea específica y pueden ser reutilizadas en cualquier parte de un programa.
 11. **¿Cómo funciona?: Librerías**
+    - Son como cajas donde puedes almacenar información para usarla más tarde en tu programa.
 12. **Aplicaciones de Python en la Actualidad: ¿Dónde se Usa?**
+    - Conjuntos de funciones y herramientas predefinidas que puedes usar para realizar tareas específicas sin tener que escribir todo desde cero.
 
 ### Material de Soporte:
 - [Video Introductorio sobre Inteligencia Artificial](https://youtu.be/RtevrQZCdAU?si=wKaAsK5Q-UobOIy-)
