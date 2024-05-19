@@ -29,7 +29,7 @@
 11. **¿Cómo funciona?: Librerías**
     - Conjuntos de funciones y herramientas predefinidas que puedes usar para realizar tareas específicas sin tener que escribir todo desde cero.
 12. **Aplicaciones de Python en la Actualidad: ¿Dónde se Usa?**
-13. **Actividad: ¿cuánto necesito para pasar?
+13. **Actividad: ¿cuánto necesito para pasar?**
     - Mini programa que usa variables y funciones para repasar lo que ya se explicó.
    
 
