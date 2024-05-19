@@ -35,3 +35,4 @@
 
 ### Material de Soporte:
 - [Video Introductorio sobre Inteligencia Artificial](https://youtu.be/RtevrQZCdAU?si=wKaAsK5Q-UobOIy-)
+
