@@ -59,5 +59,5 @@ nota_minima = 3.0 # Nota mínima para pasar
 
 nota_necesaria = calcular_nota_necesaria(notas, porcentajes, nota_minima)
 print(f'Necesitas sacar {nota_necesaria:.2f} en la próxima nota para pasar la materia.')
-`
+` `ddd`
 
