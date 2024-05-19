@@ -1,4 +1,4 @@
-`def calcular_nota_necesaria(notas, porcentajes, nota_minima):
+` def calcular_nota_necesaria(notas, porcentajes, nota_minima):
 
     # Covertir porcentajes a fracciones
     porcentajes = [porcentaje / 100 for porcentaje in porcentajes]
